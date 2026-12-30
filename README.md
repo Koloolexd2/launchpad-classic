@@ -32,6 +32,8 @@ This is a new app written from scratch in Swift and AppKit. It contains no Apple
 2. Move `Launchpad.app` to your Applications folder and open it.
 3. The app is not notarized by Apple, so macOS will probably block it the first time. If you trust it, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
+Drag Launchpad from Applications to the Dock to keep it one click away.
+
 ### Build it yourself
 
 ```bash
@@ -41,8 +43,6 @@ zsh build.sh
 cp -R build/Launchpad.app /Applications/
 open /Applications/Launchpad.app
 ```
-
-Drag Launchpad from Applications to the Dock to keep it one click away.
 
 ## Controls
 
